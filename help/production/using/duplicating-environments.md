@@ -121,7 +121,7 @@ Verifica che il numero di opzioni/conti esportati sia uguale al numero di righe 
 >
 >Il numero di righe da esportare in un&#39;esportazione di pacchetto è 1000 righe. Se il numero di opzioni o account esterni è superiore a 1000, è necessario eseguire diverse esportazioni.
 > 
->Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (documentazione di Campaign v8).
+>Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (documentazione di Campaign v8).
 
 >[!NOTE]
 >

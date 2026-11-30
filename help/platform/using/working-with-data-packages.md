@@ -54,9 +54,9 @@ I pacchetti di dati consentono la visualizzazione delle entità del database di 
 
 >[!NOTE]
 >
->Nell’ambito della transizione da Campaign v7 a v8, il set di documentazione di Campaign Classic è stato razionalizzato e riorganizzato. Le funzioni comuni sono ora disponibili esclusivamente nel set di documentazione di Campaign v8. Per informazioni su come esportare, importare e gestire pacchetti di dati e sulle best practice per organizzarli, consulta [Utilizzare i pacchetti di dati](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages){target="_blank"} (documentazione di Campaign v8).
+>Nell’ambito della transizione da Campaign v7 a v8, il set di documentazione di Campaign Classic è stato razionalizzato e riorganizzato. Le funzioni comuni sono ora disponibili esclusivamente nel set di documentazione di Campaign v8. Per informazioni su come esportare, importare e gestire pacchetti di dati e sulle best practice per organizzarli, consulta [Utilizzare i pacchetti di dati](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/packages){target="_blank"} (documentazione di Campaign v8).
 >
->[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages){target="_blank"}
+>[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/packages){target="_blank"}
 
 ## Installare un pacchetto integrato {#installing-a-standard-package}
 
