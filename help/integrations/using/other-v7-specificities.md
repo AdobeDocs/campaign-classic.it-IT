@@ -44,11 +44,11 @@ ht-degree: 1%
 ---
 # Altre specificità dell’integrazione v7 {#other-v7-specificities}
 
-Le seguenti integrazioni sono comuni a Campaign v7 e v8. Sono documentate nella [documentazione di Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/integration){target="_blank"}. Questa pagina descrive cosa si applica solo alle distribuzioni on-premise e ibride.
+Le seguenti integrazioni sono comuni a Campaign v7 e v8. Sono documentate nella [documentazione di Campaign v8](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/connect/integration){target="_blank"}. Questa pagina descrive cosa si applica solo alle distribuzioni on-premise e ibride.
 
 ## Experience Cloud Triggers {#triggers}
 
-Per ulteriori informazioni su come utilizzare questa funzione, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}.
+Per ulteriori informazioni su come utilizzare questa funzione, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}.
 
 Di seguito sono riportate le specificità per le distribuzioni on-premise e ibride:
 
@@ -69,7 +69,7 @@ Di seguito sono riportate le specificità per le distribuzioni on-premise e ibri
 
 ## Adobe Experience Manager {#aem}
 
-Per ulteriori informazioni su come utilizzare questa funzione, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}.
+Per ulteriori informazioni su come utilizzare questa funzione, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}.
 
 Di seguito sono riportate le specificità per le distribuzioni on-premise e ibride:
 
@@ -93,17 +93,17 @@ Assets condiviso da Adobe Experience Cloud può essere utilizzato nelle e-mail e
 
 1. Nella finestra di modifica, seleziona l’opzione per aggiungere un’immagine:
 
-   * Se si utilizza la [modalità di modifica standard](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/defining-the-email-content.html#adding-images){target="_blank"}, selezionare **[!UICONTROL Image]** > **[!UICONTROL Select a shared asset]**.
+   * Se si utilizza la [modalità di modifica standard](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/emails/defining-the-email-content.html?lang=it#adding-images){target="_blank"}, selezionare **[!UICONTROL Image]** > **[!UICONTROL Select a shared asset]**.
 
      ![](assets/dam_insert_image_standard.png)
 
-   * Se utilizzi la [modalità di modifica avanzata](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} (documentazione di Campaign v8) (DCE), passa a un blocco di immagine, quindi tramite il menu contestuale, seleziona **[!UICONTROL Select a shared asset]**.
+   * Se utilizzi la [modalità di modifica avanzata](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} (documentazione di Campaign v8) (DCE), passa a un blocco di immagine, quindi tramite il menu contestuale, seleziona **[!UICONTROL Select a shared asset]**.
 
      ![](assets/dam_insert_image_dce.png)
 
      >[!NOTE]
      >
-     >Non è possibile inserire immagini condivise da Adobe Campaign in [accesso Web](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/campaign-ui#ui-access){target="_blank"} (documentazione di Campaign v8) quando si utilizza DCE.
+     >Non è possibile inserire immagini condivise da Adobe Campaign in [accesso Web](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/new/campaign-ui#ui-access){target="_blank"} (documentazione di Campaign v8) quando si utilizza DCE.
 
 1. Nella finestra di selezione visualizzata, seleziona un’immagine, quindi conferma.
 
@@ -113,11 +113,11 @@ Assets condiviso da Adobe Experience Cloud può essere utilizzato nelle e-mail e
 
 >[!NOTE]
 >
->Se utilizzi l’integrazione con Adobe Target, puoi utilizzare un’immagine condivisa come immagine predefinita. Consulta [questa pagina](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-at){target="_blank"} (documentazione di Campaign v8).
+>Se utilizzi l’integrazione con Adobe Target, puoi utilizzare un’immagine condivisa come immagine predefinita. Consulta [questa pagina](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/connect/ac-at){target="_blank"} (documentazione di Campaign v8).
 
 ## Adobe Target {#target}
 
-Per ulteriori informazioni su come utilizzare questa funzione, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}.
+Per ulteriori informazioni su come utilizzare questa funzione, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}.
 
 Di seguito sono riportate le specificità per le distribuzioni on-premise e ibride:
 
@@ -148,7 +148,7 @@ Per configurare questa integrazione in Adobe Campaign, effettua le seguenti oper
 
 ## Condivisione del pubblico {#audience-sharing}
 
-Per ulteriori informazioni su come utilizzare questa funzione, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}.
+Per ulteriori informazioni su come utilizzare questa funzione, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}.
 
 Di seguito sono riportate le specificità per le distribuzioni on-premise e ibride:
 

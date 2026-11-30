@@ -48,4 +48,4 @@ Gli addetti al marketing e gli operatori utilizzano i moduli di input per creare
 ## Moduli di input nella documentazione di Campaign v8 {#v8-documentation}
 
 * [Modifica moduli](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (documentazione di Campaign v8): tipi di moduli, immagini, crea un modulo semplice o multipagina, modifica un modulo standard e convalida i moduli.
-* [Moduli di input](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} (documentazione di Campaign v8): struttura, formattazione, contenitori e controlli dei moduli di input.
+* [Moduli di input](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} (documentazione di Campaign v8): struttura, formattazione, contenitori e controlli dei moduli di input.
