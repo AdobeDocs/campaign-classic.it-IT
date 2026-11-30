@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: b465480b35e0fa38bee7a1760a05f984b46e9366
 workflow-type: tm+mt
-source-wordcount: '1321'
-ht-degree: 3%
+source-wordcount: '1335'
+ht-degree: 2%
 ---
 # Duplicazione di ambienti{#duplicating-environments}
 
@@ -121,7 +121,7 @@ Verifica che il numero di opzioni/conti esportati sia uguale al numero di righe 
 >
 >Il numero di righe da esportare in un&#39;esportazione di pacchetto è 1000 righe. Se il numero di opzioni o account esterni è superiore a 1000, è necessario eseguire diverse esportazioni.
 > 
->Per ulteriori informazioni, consulta [questa sezione](../../platform/using/working-with-data-packages.md#exporting-packages).
+>Per ulteriori informazioni, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (documentazione di Campaign v8).
 
 >[!NOTE]
 >

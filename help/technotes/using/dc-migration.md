@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Security
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '1557'
 ht-degree: 2%
@@ -66,7 +66,7 @@ Il programma ha tre obiettivi principali:
 * **MID/RT** - Server di esecuzione messaggi ospitati su Adobe Cloud (MID per campagne batch e RT per messaggi unitari in tempo reale)
 * **Programma di aggiornamento annuale** - questo programma offre maggiore sicurezza, supporto migliorato, manutenzione e stabilità migliorate. Semplifica inoltre gli aggiornamenti futuri e consente l’accesso a nuove funzionalità in Campaign.  [Ulteriori informazioni](../../rn/using/rn-overview.md#yearly-upgrade).
 * **AWS** - Amazon Web Services (cloud pubblico Amazon)
-* **SFTP** - Protocollo di trasferimento file protetto. [Ulteriori informazioni](../../platform/using/sftp-server-usage.md).
+* **SFTP** - Protocollo di trasferimento file protetto. [Ulteriori informazioni](../../platform/using/import-and-export-data.md).
 
 
 >[!NOTE]

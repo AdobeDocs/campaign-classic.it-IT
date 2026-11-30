@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
-source-wordcount: '1453'
+source-wordcount: '1468'
 ht-degree: 9%
 ---
 # Installare i pacchetti incorporati di Campaign Classic{#installing-campaign-standard-packages}
@@ -223,7 +223,7 @@ Nella tabella seguente sono elencati tutti i pacchetti incorporati di Campaign.
   </tr> 
   <tr> 
    <td> Integrazione dei tipi di pubblico condivisi di Adobe Experience Cloud<br /> </td> 
-   <td> Consente di scambiare e condividere tipi di pubblico/segmenti con soluzioni e app Adobe CX Enterprise. Richiede IMS. <a href="../../integrations/using/sharing-audiences-with-adobe-experience-cloud.md">Ulteriori informazioni</a> <br /> </td> 
+   <td> Consente di scambiare e condividere tipi di pubblico/segmenti con soluzioni e app Adobe CX Enterprise. Richiede IMS. <a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Ulteriori informazioni</a> (documentazione di Campaign v8) <br /> </td> 
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 
