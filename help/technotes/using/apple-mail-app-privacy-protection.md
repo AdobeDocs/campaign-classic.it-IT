@@ -41,9 +41,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2191'
 ht-degree: 1%
 ---
 # Protezione della privacy della posta nell’app Mail di Apple
@@ -360,7 +360,7 @@ Si consiglia vivamente di conservare questi dati, per diversi motivi:
 
 * Questi dati vengono conservati da Adobe Campaign per un periodo limitato. Il periodo di conservazione varia a seconda della configurazione dell’istanza.
 
-  Controlla la configurazione dell’istanza. [Ulteriori informazioni](../../platform/using/privacy-management.md#data-retention).
+  Controlla la configurazione dell’istanza. [Ulteriori informazioni](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}.
 
 * A parte le modifiche recenti di Apple, puoi utilizzare i dati di tracciamento per aggiungere un valore immenso per stimolare il coinvolgimento del pubblico.
 * Apple potrebbe apportare ulteriori modifiche alla sua app Mail nativa e alla sua funzione di protezione della privacy della posta.
@@ -369,11 +369,11 @@ Per tutti questi motivi, si consiglia vivamente di esportare questi dati il prim
 
 #### Come posso conservare i dati di tracciamento?
 
-Per conservare i dati di tracciamento, devi esportarli da Adobe Campaign al tuo sistema informativo. [Ulteriori informazioni](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentazione di Campaign v8).
+Per conservare i dati di tracciamento, devi esportarli da Adobe Campaign al tuo sistema informativo. [Ulteriori informazioni](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentazione di Campaign v8).
 
 >[!IMPORTANT]
 >
->L&#39;esempio seguente si concentra sullo schema predefinito `nms:Recipient`, che è lo schema di profilo predefinito. Se utilizzi mappature di destinazione personalizzate aggiuntive associate a profili personalizzati, ti consigliamo di estendere questa strategia di esportazione a tutte le tabelle di registri personalizzate. [Ulteriori informazioni](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentazione di Campaign v8).
+>L&#39;esempio seguente si concentra sullo schema predefinito `nms:Recipient`, che è lo schema di profilo predefinito. Se utilizzi mappature di destinazione personalizzate aggiuntive associate a profili personalizzati, ti consigliamo di estendere questa strategia di esportazione a tutte le tabelle di registri personalizzate. [Ulteriori informazioni](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentazione di Campaign v8).
 
 ##### Principio
 
