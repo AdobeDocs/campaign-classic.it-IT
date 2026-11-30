@@ -61,10 +61,10 @@ Prenditi del tempo per esaminare la [Lista di controllo sicurezza e privacy](../
 
 I seguenti argomenti relativi alla privacy sono comuni a Campaign v7 e v8. Sono documentati nella documentazione di Campaign v8:
 
-* [Gestione della privacy](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: normative (GDPR, CCPA, PDPA, LGPD, CASL, VCDPA e CPA), diritto di accesso e diritto all&#39;oblio, gestione del consenso, conservazione dei dati e gestione dei diritti.
-* [Dati personali e utenti tipo](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: il titolare del trattamento, il responsabile del trattamento e i ruoli dell&#39;interessato.
+* [Gestione della privacy](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: normative (GDPR, CCPA, PDPA, LGPD, CASL, VCDPA e CPA), diritto di accesso e diritto all&#39;oblio, gestione del consenso, conservazione dei dati e gestione dei diritti.
+* [Dati personali e utenti tipo](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: il titolare del trattamento, il responsabile del trattamento e i ruoli dell&#39;interessato.
 * [Rinuncia alla vendita di informazioni personali (CCPA)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: archivia e tiene traccia della rinuncia alla vendita di dati personali.
-* [Funzionalità di tracciamento](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: cookie, tracciamento dei messaggi e web tracking.
+* [Funzionalità di tracciamento](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: cookie, tracciamento dei messaggi e web tracking.
 
 ## Privacy in Campaign v7 {#v7-documentation}
 
