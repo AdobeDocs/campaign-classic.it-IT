@@ -17,7 +17,7 @@ feature_v2:
 subfeature_v2:
   - id: cbcf4d90-26be-46e2-b16a-aebc529dc41e
     internal-label: Analytics integration
-source-git-commit: 9c678f353d367115bc188da80f07e018c44e2612
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '889'
 ht-degree: 3%
@@ -50,7 +50,7 @@ Se ti trovi in una distribuzione **on-premise o ibrida**, completa i passaggi se
 1. [Aggiorna l&#39;ambiente Campaign](../../production/using/build-upgrade.md) a una build che includa le modifiche di Adobe Analytics 2.0. Puoi verificare da quale build esegui [!UICONTROL Help > About...] (consulta [come controllare la versione di Campaign](../../platform/using/launching-adobe-campaign.md#getting-your-campaign-version)).
 1. Esamina quali dei casi d’uso sopra riportati si applicano alla tua istanza, poiché da essa dipende il passaggio successivo.
 1. Se utilizzi il flusso di remarketing, il flusso di lavoro [!UICONTROL webAnalyticsFindConverted] richiede un canale SFTP dedicato per scambiare dati con Adobe Analytics 2.0. Impostare come segue; in caso contrario, andare al passaggio successivo.
-   1. Esegui il provisioning di un server SFTP per l&#39;istanza utilizzando l&#39;autenticazione basata su chiave, seguendo le [best practice per il server SFTP](../../platform/using/sftp-server-usage.md) che avresti applicato a qualsiasi altra integrazione SFTP esterna. Adobe fornisce uno [script di configurazione SFTP di esempio](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"} per aiutarti a iniziare.
+   1. Esegui il provisioning di un server SFTP per l&#39;istanza utilizzando l&#39;autenticazione basata su chiave, seguendo le [best practice per il server SFTP](../../platform/using/import-and-export-data.md) che avresti applicato a qualsiasi altra integrazione SFTP esterna. Adobe fornisce uno [script di configurazione SFTP di esempio](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"} per aiutarti a iniziare.
    1. Registra i dettagli di connessione del server in Adobe Analytics eseguendo lo script consegnato con la nuova build:
 
       ```
@@ -64,8 +64,8 @@ Se ti trovi in una distribuzione **on-premise o ibrida**, completa i passaggi se
       ```
 
    1. Inserisci nell’elenco Consentiti Adobe Analytics sul server SFTP, poiché le esportazioni di remarketing vengono avviate solo da un set fisso di intervalli IP di Adobe:
-      * [Cerca gli indirizzi IP correnti della raccolta dati di Adobe Analytics](https://experienceleague.adobe.com/it/docs/core-services/interface/data-collection/ip-addresses){target="_blank"} e aggiungili all&#39;elenco consentiti del tuo server SFTP. Le esportazioni di Analytics basate su FTP (inclusi i feed di dati) provengono solo da indirizzi IPv4 nelle aree di Londra, Oregon e Singapore.
-      * [Recupera la chiave pubblica di Adobe Analytics](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-18141){target="_blank"} e aggiungila al file `authorized_keys` sul tuo server SFTP in modo che Analytics possa eseguire l&#39;autenticazione.
+      * [Cerca gli indirizzi IP correnti della raccolta dati di Adobe Analytics](https://experienceleague.adobe.com/en/docs/core-services/interface/data-collection/ip-addresses){target="_blank"} e aggiungili all&#39;elenco consentiti del tuo server SFTP. Le esportazioni di Analytics basate su FTP (inclusi i feed di dati) provengono solo da indirizzi IPv4 nelle aree di Londra, Oregon e Singapore.
+      * [Recupera la chiave pubblica di Adobe Analytics](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-18141){target="_blank"} e aggiungila al file `authorized_keys` sul tuo server SFTP in modo che Analytics possa eseguire l&#39;autenticazione.
 1. Abilita il flag di funzione `FEATUREFLAG_USE_ANALYTICS_20_API` nell&#39;istanza creando o impostando `longvalue` dell&#39;opzione su `1` in [!UICONTROL xtkOption], in **[!UICONTROL Administration]> [!UICONTROL Platform] >[!UICONTROL Options]** nella struttura di Campaign Explorer. Questo passaggio è obbligatorio indipendentemente dal caso d’uso applicabile in precedenza.
 1. Convalida la migrazione esercitando ogni caso d’uso che si applica alla tua istanza (invia una campagna di test, verifica che gli indicatori arrivino in Analytics e conferma i dati di remarketing, se applicabile) prima di disattivare qualsiasi connettività precedente.
 
@@ -94,7 +94,7 @@ Per creare il set di classificazione:
 
 1. Fai clic su **[!UICONTROL Save]**.
 
-Questo set di classificazione verrà individuato automaticamente da Campaign al momento della configurazione dell’account esterno nel passaggio successivo. Per ulteriori informazioni sui set di classificazione, consulta la [documentazione di Adobe Analytics](https://experienceleague.adobe.com/it/docs/analytics/components/classifications/sets/create-set){target="_blank"}.
+Questo set di classificazione verrà individuato automaticamente da Campaign al momento della configurazione dell’account esterno nel passaggio successivo. Per ulteriori informazioni sui set di classificazione, consulta la [documentazione di Adobe Analytics](https://experienceleague.adobe.com/en/docs/analytics/components/classifications/sets/create-set){target="_blank"}.
 
 ## Hai bisogno di aiuto? {#need-help}
 
