@@ -11,7 +11,7 @@ nudge: false
 source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
 source-wordcount: '1217'
-ht-degree: 96%
+ht-degree: 99%
 ---
 
 # Documentazione di Adobe Campaign Classic v7 {#using}

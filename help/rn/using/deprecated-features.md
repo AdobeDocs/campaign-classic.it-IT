@@ -46,7 +46,7 @@ topic_v2:
 source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
 source-wordcount: '1846'
-ht-degree: 95%
+ht-degree: 97%
 ---
 # Funzioni obsolete e rimosse {#deprecated-and-removed-features}
 
@@ -86,7 +86,7 @@ I clienti sono invitati a verificare se utilizzano la funzionalità nella distri
 </tr>
 <tr>
  <td>SDK precedente di Campaign (Neolane)</td>
- <td><p>L’SDK Campaign (Neolane) per applicazioni mobili è ora obsoleto. Al suo posto, puoi utilizzare l’SDK per Adobe Experience Platform Mobile configurando l’estensione Adobe Campaign nell’interfaccia utente di raccolta dati. Adobe Experience Platform Mobile SDK consente di alimentare soluzioni e servizi Adobe CX Enterprise nelle app mobili. La configurazione degli SDK viene gestita tramite l’interfaccia utente di raccolta dati, per un’impostazione flessibile e integrazioni estensibili basate su regole. Scopri come configurare il canale app mobile nella <a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/push/push-settings">Documentazione di Campaign v8</a>.</p>
+ <td><p>L’SDK Campaign (Neolane) per applicazioni mobili è ora obsoleto. Al suo posto, puoi utilizzare l’SDK per Adobe Experience Platform Mobile configurando l’estensione Adobe Campaign nell’interfaccia utente di raccolta dati. L’SDK di Adobe Experience Platform Mobile aiuta a potenziare soluzioni e servizi di Adobe CX Enterprise nelle app mobili. La configurazione degli SDK viene gestita tramite l’interfaccia utente di raccolta dati, per un’impostazione flessibile e integrazioni estensibili basate su regole. Scopri come configurare il canale app mobile nella <a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/push/push-settings">Documentazione di Campaign v8</a>.</p>
 </td>
 </tr>
 <tr>
@@ -129,7 +129,7 @@ In questa sezione sono elencate le funzionalità rimosse da Campaign Classic.
   <tr>
   <td>Autenticazione OAuth (OAuth e JWT)<br></td>
   <td><p> L’autenticazione dell’integrazione di Triggers per accedere alla pipeline, originariamente basata sulla configurazione di autenticazione OAuth, è ora stata cambiata e spostata in Adobe I/O. Questa modalità di autenticazione è stata dichiarata obsoleta con la versione 20.3 di Campaign.<p>
-  <p>Se utilizzi l'integrazione Triggers, scopri come adattare l'implementazione <a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">in questa pagina</a> (documentazione di Campaign v8).</p> 
+  <p>Se utilizzi l'integrazione Triggers, scopri come adattare l'implementazione <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">in questa pagina</a> (documentazione di Campaign v8).</p> 
   <p>Per ulteriori informazioni sulla obsolescenza dell’autenticazione OAuth, fare riferimento a questa <a href="https://github.com/AdobeDocs/analytics-1.4-apis/blob/master/docs/APIEOL.md">pagina</a></p> 
   <!--p><em>Target removal date: October 20, 2021. Hosted environments benefit from an extension until May 25, 2022. </em></p-->
   </td>
@@ -143,7 +143,7 @@ In questa sezione sono elencate le funzionalità rimosse da Campaign Classic.
   </tr>
   <tr>
   <td>Dominio demdex<br></td>
-  <td><p> A partire dalla versione 21.1.3 di Campaign, il dominio demdex utilizzato per importare ed esportare i tipi di pubblico in Adobe CX Enterprise non è più disponibile. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Ulteriori informazioni</a> (documentazione di Campaign v8)</p> 
+  <td><p> A partire dalla versione di Campaign 21.1.3, il dominio demdex utilizzato per importare ed esportare i tipi di pubblico in Adobe CX Enterprise non è più disponibile. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Ulteriori informazioni</a> (documentazione di Campaign v8)</p> 
   </td>
   </tr>
    <tr> 
