@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1468'
-ht-degree: 9%
+source-wordcount: '1480'
+ht-degree: 8%
 ---
 # Installare i pacchetti incorporati di Campaign Classic{#installing-campaign-standard-packages}
 
@@ -168,7 +168,7 @@ Nella tabella seguente sono elencati tutti i pacchetti incorporati di Campaign.
   </tr> 
   <tr> 
    <td> Marketing Analytics<br /> </td> 
-   <td> Consente di analizzare e misurare i dati, calcolare le statistiche, semplificare e ottimizzare la creazione e il calcolo dei rapporti. Inoltre, puoi creare rapporti e creare popolazioni target. Facoltativo. <a href="../../reporting/using/ac-cubes.md">Ulteriori informazioni</a><br /> </td> 
+   <td> Consente di analizzare e misurare i dati, calcolare le statistiche, semplificare e ottimizzare la creazione e il calcolo dei rapporti. Inoltre, puoi creare rapporti e creare popolazioni target. Facoltativo. <a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes" target="_blank">Ulteriori informazioni</a><br /> </td> 
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 
