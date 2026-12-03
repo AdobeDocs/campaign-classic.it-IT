@@ -43,10 +43,10 @@ topic_v2:
     internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1846'
-ht-degree: 97%
+source-wordcount: '1862'
+ht-degree: 96%
 ---
 # Funzioni obsolete e rimosse {#deprecated-and-removed-features}
 
@@ -129,13 +129,13 @@ In questa sezione sono elencate le funzionalità rimosse da Campaign Classic.
   <tr>
   <td>Autenticazione OAuth (OAuth e JWT)<br></td>
   <td><p> L’autenticazione dell’integrazione di Triggers per accedere alla pipeline, originariamente basata sulla configurazione di autenticazione OAuth, è ora stata cambiata e spostata in Adobe I/O. Questa modalità di autenticazione è stata dichiarata obsoleta con la versione 20.3 di Campaign.<p>
-  <p>Se utilizzi l'integrazione Triggers, scopri come adattare l'implementazione <a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">in questa pagina</a> (documentazione di Campaign v8).</p> 
+  <p>Se utilizzi l'integrazione Triggers, scopri come adattare l'implementazione <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">in questa pagina</a> (documentazione di Campaign v8).</p> 
   <p>Per ulteriori informazioni sulla obsolescenza dell’autenticazione OAuth, fare riferimento a questa <a href="https://github.com/AdobeDocs/analytics-1.4-apis/blob/master/docs/APIEOL.md">pagina</a></p> 
   <!--p><em>Target removal date: October 20, 2021. Hosted environments benefit from an extension until May 25, 2022. </em></p-->
   </td>
   </tr>
    <td>Generazione rapporti<br></td>
-   <td><p>In seguito alla fine del ciclo di vita di Adobe Flash Player, il rapporto si misurazione e il motore di rendering del grafico non sono più disponibili. <a href="../../reporting/using/creating-a-new-report.md">Ulteriori informazioni</a></p>
+   <td><p>In seguito alla fine del ciclo di vita di Adobe Flash Player, il rapporto si misurazione e il motore di rendering del grafico non sono più disponibili. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">Ulteriori informazioni</a></p>
   </tr>
   <tr>  
    <td>Canale fax<br></td>
@@ -143,7 +143,7 @@ In questa sezione sono elencate le funzionalità rimosse da Campaign Classic.
   </tr>
   <tr>
   <td>Dominio demdex<br></td>
-  <td><p> A partire dalla versione di Campaign 21.1.3, il dominio demdex utilizzato per importare ed esportare i tipi di pubblico in Adobe CX Enterprise non è più disponibile. <a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Ulteriori informazioni</a> (documentazione di Campaign v8)</p> 
+  <td><p> A partire dalla versione di Campaign 21.1.3, il dominio demdex utilizzato per importare ed esportare i tipi di pubblico in Adobe CX Enterprise non è più disponibile. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Ulteriori informazioni</a> (documentazione di Campaign v8)</p> 
   </td>
   </tr>
    <tr> 

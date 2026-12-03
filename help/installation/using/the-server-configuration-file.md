@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Optimization
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '8113'
+source-wordcount: '8130'
 ht-degree: 8%
 ---
 # Il file di configurazione del server{#the-server-configuration-file}
@@ -431,7 +431,7 @@ Nel nodo **dataStore > dataSource > pool**, configura i parametri del pool di co
   </tr> 
   <tr> 
    <td> maxCnx<br /> </td> 
-   <td> Numero massimo di connessioni consentite prima di rifiutare una nuova connessione. Vedi questa <a href="https://helpx.adobe.com/it/campaign/kb/how-to-increase-the-maximum-number-of-database-connections-from-.html">nota tecnica</a>.<br /> </td> 
+   <td> Numero massimo di connessioni consentite prima di rifiutare una nuova connessione. Vedi questa <a href="https://helpx.adobe.com/campaign/kb/how-to-increase-the-maximum-number-of-database-connections-from-.html">nota tecnica</a>.<br /> </td> 
    <td> Breve<br /> </td> 
   </tr> 
   <tr> 
@@ -729,7 +729,7 @@ Parametri diversi del nodo **ims**. Configurazione per la connessione di Campaig
 
 Parametri diversi del nodo **javaScript**. Questa è la configurazione dell’interprete JavaScript.
 
-Per ulteriori informazioni, consulta la [documentazione sul reporting](../../reporting/using/actions-on-reports.md#memory-allocation).
+Per ulteriori informazioni, consulta la [documentazione sul reporting](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
 
 <table> 
  <thead> 
@@ -1646,9 +1646,9 @@ Parametri diversi del nodo **mta**. Si tratta della configurazione degli agenti 
    <td> statServerAddress<br /> </td> 
    <td> Indirizzo del server delle statistiche di consegna, indicato come 
     &lt;dns o ip&gt; 
-      <code>&lbrack;</code>: 
+      <code>[</code>: 
      &lt;porta&gt; 
-       <code>&rbrack;</code>. Consulta 
+       <code>]</code>. Consulta 
       <a href="../../installation/using/email-deliverability.md#coordinates-of-the-statistics-server" target="_blank">Coordinate del server delle statistiche</a>. 
       <br /> 
      </td> 

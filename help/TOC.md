@@ -8,9 +8,9 @@ user-guide-description: Documentazione del prodotto Adobe Campaign Classic v7.
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1217'
+source-wordcount: '1129'
 ht-degree: 99%
 ---
 
@@ -41,6 +41,7 @@ ht-degree: 99%
     + [Informazioni sui profili](platform/using/about-profiles.md)
     + [Aggiornare i dati](platform/using/updating-data.md)
   + [Importare ed esportare dati](platform/using/import-and-export-data.md)
+  + [Introduzione al reporting](reporting/using/about-reporting.md)
   + Autorizzazioni {#permissions}
     + [Introduzione alle autorizzazioni](platform/using/access-management.md)
     + Autenticazione nativa (legacy) {#native}
@@ -345,30 +346,6 @@ ht-degree: 99%
     + [Modificare il comportamento standard del motore](interaction/using/hooks.md)
     + [Architetture distribuite](interaction/using/distributed-architectures.md)
     + [Configurazione del buffer dati](installation/using/interaction-data-buffer.md)
-+ Progettare e condividere i rapporti {#reporting}
-  + Introduzione al reporting {#reporting-in-adobe-campaign}
-    + [Best practice per il reporting](reporting/using/best-practices.md)
-  + Accedere ai rapporti incorporati {#accessing-built-in-reports}
-    + [Informazioni sui rapporti incorporati](reporting/using/about-campaign-built-in-reports.md)
-  + Analizzare le popolazioni {#analyzing-populations}
-    + [Che cos’è l’analisi descrittiva](reporting/using/about-descriptive-analysis.md)
-    + [Creare il primo rapporto di analisi descrittiva](reporting/using/using-the-descriptive-analysis-wizard.md)
-    + [Gestire e configurare il rapporto di analisi](reporting/using/processing-a-report.md)
-    + [Casi di utilizzo dei rapporti di analisi](reporting/using/use-cases.md)
-  + Creare nuovi rapporti {#creating-new-reports}
-    + [Passaggi chiave per progettare un rapporto](reporting/using/about-reports-creation-in-campaign.md)
-    + [Creare un nuovo rapporto](reporting/using/creating-a-new-report.md)
-    + [Raccogliere dati da analizzare](reporting/using/collecting-data-to-analyze.md)
-    + [Utilizzare il contesto](reporting/using/using-the-context.md)
-    + [Creare una tabella](reporting/using/creating-a-table.md)
-    + [Creare un grafico](reporting/using/creating-a-chart.md)
-    + [Layout degli elementi](reporting/using/element-layout.md)
-    + [Definire un contenuto condizionale](reporting/using/defining-a-conditional-content.md)
-    + [Funzionalità avanzate](reporting/using/advanced-functionalities.md)
-    + [Proprietà del rapporto](reporting/using/properties-of-the-report.md)
-    + [Configurare l’accesso al rapporto](reporting/using/configuring-access-to-the-report.md)
-    + [Azioni sui rapporti](reporting/using/actions-on-reports.md)
-  + [Progettare rapporti con cubi](reporting/using/ac-cubes.md)
 + Integrare con [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
   + [Introduzione alle integrazioni con Campaign](integrations/using/about-campaign-integrations.md)
   + [Creare un account tecnico Adobe personale](integrations/using/oauth-technical-account.md)
