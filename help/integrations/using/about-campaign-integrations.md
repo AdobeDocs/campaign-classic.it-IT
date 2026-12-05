@@ -108,11 +108,11 @@ Queste integrazioni sono comuni a Campaign v7 e v8. Sono documentate solo nella 
   </tr> 
   <tr> 
    <td> <strong>Assets</strong><br /> </td> 
-   <td> Configura questa integrazione per inserire le risorse dalla libreria CX Enterprise nelle e-mail e nelle pagine di destinazione create in Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Ulteriori informazioni</a> sull'integrazione Adobe Campaign - Assets. Vedi anche <a href="other-v7-specificities.md#assets">specifiche on-premise e ibride</a>.</p><br /> </td> 
+   <td> Configura questa integrazione per inserire le risorse dalla libreria CX Enterprise nelle e-mail e nelle pagine di destinazione create in Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Ulteriori informazioni</a> sull'integrazione Adobe Campaign - Assets. Vedi anche <a href="other-v7-specificities.md#assets">specifiche on-premise e ibride</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>AEM Assets</strong><br /> </td> 
-   <td> Configura questa integrazione per inserire le risorse dalla libreria <strong>AEM Assets</strong> nelle e-mail e nelle pagine di destinazione create in Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Ulteriori informazioni</a> sull'integrazione Adobe Campaign - AEM Assets. Vedi anche <a href="other-v7-specificities.md#assets">specifiche on-premise e ibride</a>.</p><br /> </td> 
+   <td> Configura questa integrazione per inserire le risorse dalla libreria <strong>AEM Assets</strong> nelle e-mail e nelle pagine di destinazione create in Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Ulteriori informazioni</a> sull'integrazione Adobe Campaign - AEM Assets. Vedi anche <a href="other-v7-specificities.md#assets">specifiche on-premise e ibride</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Trigger di Experience Cloud</strong><br /> </td> 

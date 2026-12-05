@@ -118,7 +118,7 @@ Controllare le colonne **[!UICONTROL Result]** di entrambe le sezioni della fine
 
    ![](assets/s_ncs_user_export_list_start.png)
 
-   Per ulteriori informazioni su come configurare l&#39;assistente all&#39;esportazione, consulta [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentazione di Campaign v8).
+   Per ulteriori informazioni su come configurare l&#39;assistente all&#39;esportazione, consulta [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentazione di Campaign v8).
 
 ## Abbonati a un servizio {#subscribing-to-a-service}
 

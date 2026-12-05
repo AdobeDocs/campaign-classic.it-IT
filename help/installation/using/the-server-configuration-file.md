@@ -729,7 +729,7 @@ Parametri diversi del nodo **ims**. Configurazione per la connessione di Campaig
 
 Parametri diversi del nodo **javaScript**. Questa è la configurazione dell’interprete JavaScript.
 
-Per ulteriori informazioni, consulta la [documentazione sul reporting](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
+Per ulteriori informazioni, consulta la [documentazione sul reporting](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
 
 <table> 
  <thead> 
