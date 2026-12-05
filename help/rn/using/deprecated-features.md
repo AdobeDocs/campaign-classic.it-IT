@@ -135,7 +135,7 @@ In questa sezione sono elencate le funzionalità rimosse da Campaign Classic.
   </td>
   </tr>
    <td>Generazione rapporti<br></td>
-   <td><p>In seguito alla fine del ciclo di vita di Adobe Flash Player, il rapporto si misurazione e il motore di rendering del grafico non sono più disponibili. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">Ulteriori informazioni</a></p>
+   <td><p>In seguito alla fine del ciclo di vita di Adobe Flash Player, il rapporto si misurazione e il motore di rendering del grafico non sono più disponibili. <a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">Ulteriori informazioni</a></p>
   </tr>
   <tr>  
    <td>Canale fax<br></td>
