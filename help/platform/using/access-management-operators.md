@@ -95,7 +95,7 @@ Per creare un nuovo operatore e concedere le autorizzazioni, effettua le seguent
 
    Questa sezione ti consente anche di collegare un operatore a un’entità organizzativa. Per ulteriori informazioni, fai riferimento alla [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/distributed-marketing/about-distributed-marketing.html?lang=it){target="_blank"}.
 
-1. Selezionare le autorizzazioni concesse all&#39;operatore nella sezione **[!UICONTROL Operator access rights]**.
+1. Select le autorizzazioni concesse all&#39;operatore nella sezione **[!UICONTROL Operator access rights]**.
 
    Per assegnare i diritti all&#39;operatore, fare clic sul pulsante **[!UICONTROL Add]** situato sopra l&#39;elenco dei diritti, quindi selezionare un gruppo di operatori dall&#39;elenco dei gruppi disponibili:
 
@@ -105,7 +105,7 @@ Per creare un nuovo operatore e concedere le autorizzazioni, effettua le seguent
 
    ![](assets/s_ncs_user_rights_operators.png)
 
-   Selezionare i gruppi e/o i diritti denominati da assegnare e fare clic su **[!UICONTROL OK]** per confermare.
+   Select raggruppa e/o assegna i diritti denominati e fai clic su **[!UICONTROL OK]** per confermare.
 
 1. Fare clic su **[!UICONTROL Ok]** per creare l&#39;operatore: il profilo viene aggiunto all&#39;elenco degli operatori esistenti.
 
@@ -215,7 +215,7 @@ Per impostazione predefinita, l’operatore tecnico &quot;webapp&quot; dispone d
 
 1. Dal nodo **[!UICONTROL Administration > Access management > Operators]**, selezionare l&#39;operatore dell&#39;agente delle applicazioni Web (&#39;webapp&#39;).
 
-   Selezionare la scheda **[!UICONTROL Edit]**, quindi la scheda **[!UICONTROL Access rights]** ed eliminare dall&#39;elenco la voce ADMINISTRATION denominata right.
+   Eseguire il Select della scheda **[!UICONTROL Edit]**, quindi della scheda **[!UICONTROL Access rights]** ed eliminare dall&#39;elenco la scheda AMMINISTRAZIONE denominata a destra.
 
    ![](assets/s_ncs_default_operators_webapp_admin_right.png)
 

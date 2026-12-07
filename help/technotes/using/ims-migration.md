@@ -116,11 +116,11 @@ Per aggiungere API al progetto, effettua le seguenti operazioni:
 
 1. Fai clic su **Aggiungi API** per selezionare le API da aggiungere al progetto.
    ![](assets/do-not-translate/ims-updates-01.png)
-1. Seleziona e aggiungi l’API Adobe Campaign al progetto selezionando la casella nell’angolo superiore destro della scheda Adobe Campaign che viene visualizzata quando passi il mouse sulla scheda
+1. Select e aggiungi l’API Adobe Campaign al progetto selezionando la casella nell’angolo superiore destro della scheda Adobe Campaign che viene visualizzata quando passi il mouse sulla scheda
    ![](assets/do-not-translate/ims-updates-02.png)
 1. Fai clic su **Avanti** nella parte inferiore della schermata.
 
-### Passaggio 3: selezionare il tipo di autenticazione  {#ims-migration-step-3}
+### Passaggio 3: Select del tipo di autenticazione  {#ims-migration-step-3}
 
 Nella schermata **Configura API**, selezionare il tipo di autenticazione necessario. Per questo progetto è richiesta l&#39;autenticazione da server a server **OAuth**. Assicurati che sia selezionato e fai clic su **Avanti** nella parte inferiore della schermata.
 
