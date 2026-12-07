@@ -66,7 +66,7 @@ Sono previste le seguenti fasi:
 
 ### Passaggio 1: selezione del modulo di gestione di database {#step-1---selecting-the-database-engine}
 
-Selezionare il modulo di gestione di database nell&#39;elenco a discesa.
+Select il motore di database tra quelli nell’elenco a discesa.
 
 ![](assets/s_ncs_install_db_select_engine.png)
 
@@ -126,7 +126,7 @@ Il passaggio seguente consente di configurare le impostazioni per l&#39;accesso 
 
 ### Passaggio 4 - Pacchetti da installare {#step-4---packages-to-install}
 
-Selezionare i pacchetti da installare.
+Select i pacchetti da installare.
 
 Consulta il contratto di licenza per verificare quali soluzioni e opzioni hai il diritto di installare, ad esempio &quot;Interazione&quot; o &quot;Social Marketing&quot;.
 
@@ -225,7 +225,7 @@ Nella finestra **[!UICONTROL Database]**, definire le impostazioni di connession
 
 ### Passaggio 3 - Pacchetti da installare {#step-3---packages-to-install}
 
-Selezionare i pacchetti da installare.
+Select i pacchetti da installare.
 
 Consulta il contratto di licenza per verificare quali soluzioni e opzioni sei autorizzato a installare, ad esempio &quot;Interazione&quot; o &quot;Lead&quot;.
 
