@@ -63,7 +63,7 @@ ht-degree: 5%
 
 >[!NOTE]
 >
->Queste procedure si applicano solo agli operatori che si connettono a Campaign con autenticazione nativa. Per l&#39;autenticazione Adobe IMS, consulta [questa documentazione](https://helpx.adobe.com/it/enterprise/using/manage-users-individually.html#_blank).
+>Queste procedure si applicano solo agli operatori che si connettono a Campaign con autenticazione nativa. Per l&#39;autenticazione Adobe IMS, consulta [questa documentazione](https://helpx.adobe.com/enterprise/using/manage-users-individually.html#_blank).
 
 Un operatore è un utente di Adobe Campaign che dispone delle autorizzazioni per accedere ed eseguire azioni.
 
@@ -95,7 +95,7 @@ Per creare un nuovo operatore e concedere le autorizzazioni, effettua le seguent
 
    Questa sezione ti consente anche di collegare un operatore a un’entità organizzativa. Per ulteriori informazioni, fai riferimento alla [documentazione di Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/distributed-marketing/about-distributed-marketing.html?lang=it){target="_blank"}.
 
-1. Selezionare le autorizzazioni concesse all&#39;operatore nella sezione **[!UICONTROL Operator access rights]**.
+1. Select le autorizzazioni concesse all&#39;operatore nella sezione **[!UICONTROL Operator access rights]**.
 
    Per assegnare i diritti all&#39;operatore, fare clic sul pulsante **[!UICONTROL Add]** situato sopra l&#39;elenco dei diritti, quindi selezionare un gruppo di operatori dall&#39;elenco dei gruppi disponibili:
 
@@ -105,7 +105,7 @@ Per creare un nuovo operatore e concedere le autorizzazioni, effettua le seguent
 
    ![](assets/s_ncs_user_rights_operators.png)
 
-   Selezionare i gruppi e/o i diritti denominati da assegnare e fare clic su **[!UICONTROL OK]** per confermare.
+   Select raggruppa e/o assegna i diritti denominati e fai clic su **[!UICONTROL OK]** per confermare.
 
 1. Fare clic su **[!UICONTROL Ok]** per creare l&#39;operatore: il profilo viene aggiunto all&#39;elenco degli operatori esistenti.
 
@@ -151,7 +151,7 @@ Il collegamento **[!UICONTROL Edit the access parameters...]** consente di acced
   >
   >Anche se il loro account è disabilitato, l’operatore può comunque ricevere avvisi o notifiche da Campaign. Per interrompere l’invio delle notifiche di Campaign a questo operatore, Adobe consiglia di rimuovere l’indirizzo e-mail dal proprio profilo.
 
-* L&#39;opzione **[!UICONTROL Forbid access from the rich client]** consente di limitare l&#39;utilizzo di Adobe Campaign all&#39;[accesso Web](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/new/campaign-ui#ui-access){target="_blank"} (documentazione di Campaign v8) o tramite API: l&#39;accesso alla console client di Adobe Campaign non è più disponibile.
+* L&#39;opzione **[!UICONTROL Forbid access from the rich client]** consente di limitare l&#39;utilizzo di Adobe Campaign all&#39;[accesso Web](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/new/campaign-ui#ui-access){target="_blank"} (documentazione di Campaign v8) o tramite API: l&#39;accesso alla console client di Adobe Campaign non è più disponibile.
 * È possibile collegare una zona di sicurezza all&#39;operatore. Per ulteriori informazioni, consulta [questa pagina](../../installation/using/security-zones.md).
 * Puoi anche definire una maschera IP attendibile utilizzando il collegamento appropriato.
 
@@ -215,7 +215,7 @@ Per impostazione predefinita, l’operatore tecnico &quot;webapp&quot; dispone d
 
 1. Dal nodo **[!UICONTROL Administration > Access management > Operators]**, selezionare l&#39;operatore dell&#39;agente delle applicazioni Web (&#39;webapp&#39;).
 
-   Selezionare la scheda **[!UICONTROL Edit]**, quindi la scheda **[!UICONTROL Access rights]** ed eliminare dall&#39;elenco la voce ADMINISTRATION denominata right.
+   Eseguire il Select della scheda **[!UICONTROL Edit]**, quindi della scheda **[!UICONTROL Access rights]** ed eliminare dall&#39;elenco la scheda AMMINISTRAZIONE denominata a destra.
 
    ![](assets/s_ncs_default_operators_webapp_admin_right.png)
 

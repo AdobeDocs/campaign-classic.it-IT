@@ -71,7 +71,7 @@ Per creare un nuovo gruppo di operatori, attieniti alla seguente procedura:
 1. Fare clic sulla scheda **[!UICONTROL Content]** per definire le autorizzazioni per questo gruppo.
 1. Fare clic sul pulsante **[!UICONTROL Add]** per selezionare un diritto designato o un operatore da associare al gruppo.
 1. Fare clic sull&#39;elenco a discesa o sulla cartella a destra del campo **[!UICONTROL Folder]** per individuare i diritti o gli operatori designati da associare al gruppo.
-1. Selezionare i diritti o gli operatori da aggiungere e fare clic su **[!UICONTROL OK]** per convalidare.
+1. Select i diritti o gli operatori da aggiungere e fare clic su **[!UICONTROL OK]** per convalidare.
 
    ![](assets/s_ncs_user_create_operator_gp03.png)
 
@@ -135,7 +135,7 @@ I gruppi di operatori predefiniti sono:
 
 1. **[!UICONTROL Offer managers]**
 
-   Gli operatori di questo gruppo possono creare e gestire le offerte. Per ulteriori informazioni, consulta questa [pagina](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/interaction-settings/interaction-operators){target="_blank"} (documentazione di Campaign v8).
+   Gli operatori di questo gruppo possono creare e gestire le offerte. Per ulteriori informazioni, consulta questa [pagina](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-settings/interaction-operators){target="_blank"} (documentazione di Campaign v8).
    Questo gruppo contiene i seguenti diritti denominati:
 
    * **[!UICONTROL INSERT FOLDERS]**: diritto di inserire cartelle nella struttura Adobe Campaign (a condizione di disporre dei diritti di modifica per i rami interessati),
