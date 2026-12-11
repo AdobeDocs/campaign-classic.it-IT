@@ -44,7 +44,7 @@ topic_v2:
 source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
 source-wordcount: '2191'
-ht-degree: 1%
+ht-degree: 2%
 ---
 # Protezione della privacy della posta nell’app Mail di Apple
 
