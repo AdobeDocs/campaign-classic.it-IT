@@ -37,9 +37,9 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '368'
 ht-degree: 3%
 ---
 # Informazioni sul canale direct mail{#about-direct-mail-channel}
@@ -67,15 +67,15 @@ Per ulteriori informazioni sul canale di direct mailing, consulta la [documentaz
 Scopri i passaggi chiave relativi alla creazione di consegne e-mail e alla definizione del pubblico **nella documentazione di Campaign v8**:
 
 * [Creare una consegna direct mailing](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=it#creating-a-direct-mail-delivery){target="_blank"}: scopri i diversi passaggi necessari per creare una consegna direct mailing.
-* [Definisci il pubblico della direct mailing](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=it#creating-a-direct-mail-delivery?lang=it#defining-the-direct-mail-audience){target="_blank"}: scopri come definire il pubblico per la consegna della direct mailing identificando i profili target.
-* [Definisci il contenuto della direct mailing](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=it#creating-a-direct-mail-delivery?lang=it#defining-the-direct-mail-content){target="_blank"}: scopri come definire il contenuto della consegna della direct mailing, inclusi gli elementi di personalizzazione e i campi di dati.
+* [Definisci il pubblico della direct mailing](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=it#defining-the-direct-mail-audience){target="_blank"}: scopri come definire il pubblico per la consegna della direct mailing identificando i profili target.
+* [Definisci il contenuto della direct mailing](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=it#defining-the-direct-mail-content){target="_blank"}: scopri come definire il contenuto della consegna della direct mailing, inclusi gli elementi di personalizzazione e i campi di dati.
 
 >[!TAB Convalida e invio direct mail]
 
 Consulta queste pagine per scoprire come convalidare e inviare la consegna di direct mailing **nella documentazione di Campaign v8**:
 
-* [Convalida la consegna](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=it#creating-a-direct-mail-delivery?lang=it#validating){target="_blank"}: scopri come verificare il risultato dell&#39;analisi e il contenuto del file di output.
-* [Invia la consegna](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=it#creating-a-direct-mail-delivery?lang=it#start-delivery){target="_blank"}: scopri come inviare la consegna direct mailing generando il file di estrazione.
+* [Convalida la consegna](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=it#validating){target="_blank"}: scopri come verificare il risultato dell&#39;analisi e il contenuto del file di output.
+* [Invia la consegna](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=it#start-delivery){target="_blank"}: scopri come inviare la consegna direct mailing generando il file di estrazione.
 
 
 

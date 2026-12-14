@@ -32,10 +32,10 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '752'
-ht-degree: 2%
+source-wordcount: '778'
+ht-degree: 3%
 ---
 # Aggiornare i dati{#updating-data}
 
@@ -122,7 +122,7 @@ Controllare le colonne **[!UICONTROL Result]** di entrambe le sezioni della fine
 
 ## Abbonati a un servizio {#subscribing-to-a-service}
 
-Nella maggior parte dei casi, i destinatari si abbonano a una newsletter tramite una pagina di destinazione dedicata, come spiegato in [questa sezione](../../delivery/using/managing-subscriptions.md). Tuttavia, i profili dei destinatari filtrati possono essere abbonati a un servizio (newsletter o servizio virale) manualmente. Per eseguire questa operazione:
+Nella maggior parte dei casi, i destinatari si abbonano a una newsletter tramite una pagina di destinazione dedicata, come spiegato in [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}. Tuttavia, i profili dei destinatari filtrati possono essere abbonati a un servizio (newsletter o servizio virale) manualmente. Per eseguire questa operazione:
 
 1. Seleziona i destinatari da abbonare e fai clic con il pulsante destro del mouse.
 1. Seleziona **[!UICONTROL Actions > Subscribe selection to a service]**.
@@ -152,4 +152,4 @@ Per verificare il processo, passare alla scheda **[!UICONTROL Subscriptions]** d
 
 >[!NOTE]
 >
->Per ulteriori informazioni sulla creazione e la configurazione di Information Services, consulta [questa pagina](../../delivery/using/managing-subscriptions.md).
+>Per ulteriori informazioni sulla creazione e la configurazione di Information Services, consulta [questa pagina](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.

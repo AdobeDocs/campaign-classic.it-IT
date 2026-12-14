@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d7e5f68c0d2e0b94fd5cfdf2981bed29f33d9f62
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
 source-wordcount: '1721'
 ht-degree: 2%
@@ -57,7 +57,7 @@ ht-degree: 2%
 >
 >In questa pagina è documentata la **configurazione specifica di Campaign Classic v7** per la gestione della posta non recapitata e della quarantena nelle distribuzioni ibride e on-premise.
 
-## Informazioni sugli errori di consegna
+## Informazioni sugli errori di consegna {#understanding-delivery-failures}
 
 Per informazioni sui concetti comuni relativi agli errori di consegna, sui tipi di errore e sulla risoluzione dei problemi, consulta la [Documentazione sugli errori di consegna in Campaign v8](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/monitor/delivery-failures){target="_blank"}.
 
@@ -143,7 +143,7 @@ Per le installazioni on-premise, l&#39;MTA applica una singola regola di **gesti
 <!--![](assets/tech_quarant_domain_rules_02.png)-->
 
 * Puoi scegliere se attivare o meno alcuni standard di identificazione e chiavi di crittografia per controllare il nome di dominio, ad esempio **ID mittente**, **Chiavi di dominio**, **DKIM** e **S/MIME**.
-* I parametri **Inoltro SMTP** consentono di configurare l&#39;indirizzo IP e la porta di un server di inoltro per un dominio specifico. Per ulteriori informazioni al riguardo, consulta [questa sezione](../../installation/using/configuring-campaign-server.md#smtp-relay).
+* I parametri **Inoltro SMTP** consentono di configurare l&#39;indirizzo IP e la porta di un server di inoltro per un dominio specifico. Per ulteriori informazioni al riguardo, consulta [questa sezione](../../installation/using/configuring-campaign-server.md).
 
 Se i messaggi visualizzano **[!UICONTROL on behalf of]** nell&#39;indirizzo del mittente, assicurati di non firmare le e-mail con **ID mittente**, che è lo standard obsoleto di autenticazione delle e-mail proprietarie di Microsoft. Se l&#39;opzione **[!UICONTROL Sender ID]** è abilitata, deseleziona la casella corrispondente e contatta l&#39;[Assistenza clienti Adobe](https://helpx.adobe.com/it/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html). Il recapito messaggi non sarà influenzato.
 

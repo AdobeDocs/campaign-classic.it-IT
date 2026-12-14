@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Informazioni sul social marketing
+title: Integrare con i social media
 description: Scopri come utilizzare Campaign per interagire con i clienti tramite Twitter
 feature: Social Marketing
 audience: social
@@ -23,12 +23,12 @@ subfeature_v2:
     internal-label: Twitter integration
   - id: c35aa8ae-39a1-5077-a11b-97cb512e4004
     internal-label: Social Marketing
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '99'
-ht-degree: 15%
+source-wordcount: '101'
+ht-degree: 16%
 ---
-# Informazioni sul social marketing{#about-social-marketing}
+# Integrare con i social media{#about-social-marketing}
 
 L&#39;applicazione **Gestione dei social network** (Social Marketing) progettata per la gestione dei social network consente di interagire con i clienti acquisiti e potenziali tramite X (precedentemente noto come Twitter).
 

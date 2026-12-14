@@ -1,8 +1,7 @@
 ---
 product: campaign
-title: Informazioni su servizi e abbonamenti
+title: Servizi e abbonamenti
 description: Guida introduttiva a servizi e abbonamenti in Adobe Campaign
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Subscriptions
 role: User
 exl-id: eb72f19a-7669-4596-bf9b-8c0ce22b67bf
@@ -35,17 +34,35 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3e213ecc670d5a3cb8299c092ccbb5303858327d
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '159'
-ht-degree: 5%
+source-wordcount: '219'
+ht-degree: 3%
 ---
-# Informazioni su servizi e abbonamenti{#about-services-and-subscriptions}
+# Servizi e abbonamenti{#about-services-and-subscriptions}
 
-Adobe Campaign consente di creare e amministrare servizi di informazioni quali newsletter e di gestire gli abbonamenti a tali servizi. È possibile definire in parallelo diversi servizi, ad esempio newsletter specializzate per determinate categorie di prodotti, temi o aree di un sito Web, abbonamenti a vari tipi di messaggi di avviso e notifiche in tempo reale. Consulta [Gestire gli abbonamenti](managing-subscriptions.md).
-
-Puoi anche consentire ai destinatari della consegna di condividerli con i membri della loro rete sociale o professionale. A questo scopo, inserisci i collegamenti rilevanti nella consegna. Puoi quindi tenere traccia di questo processo di condivisione e del numero di visite alle pagine interessate. Per ulteriori informazioni, consulta [Marketing virale e social marketing](viral-and-social-marketing.md).
+Adobe Campaign consente di creare e amministrare servizi di informazioni quali newsletter e di gestire gli abbonamenti a tali servizi. È possibile definire in parallelo diversi servizi, ad esempio newsletter specializzate per determinate categorie di prodotti, temi o aree di un sito Web, abbonamenti a vari tipi di messaggi di avviso e notifiche in tempo reale.
 
 >[!NOTE]
 >
->Questa funzionalità è fornita come standard con Adobe Campaign. L’applicazione opzionale Social Marketing consente di contattare clienti attuali e potenziali tramite Facebook e X (precedentemente noti come Twitter).
+>Nell’ambito della transizione da Campaign v7 a v8, il set di documentazione di Campaign Classic è stato razionalizzato e riorganizzato. Le funzioni comuni sono ora disponibili esclusivamente nel set di documentazione di Campaign v8.
+
+>[!BEGINTABS]
+
+>[!TAB Documentazione su servizi e sottoscrizioni]
+
+Per ulteriori informazioni su servizi e abbonamenti, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
+
+
+[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+
+
+>[!TAB Abbonamenti e condivisione]
+
+Scopri come gestire servizi, abbonamenti e la condivisione delle consegne **nella documentazione di Campaign v8**:
+
+* [Gestione abbonamenti](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: crea e amministra servizi di informazioni e gestisci gli abbonamenti.
+* [Marketing virale e social marketing](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: consenti ai destinatari di condividere le consegne con la propria rete e di tenere traccia della condivisione.
+
+
+>[!ENDTABS]

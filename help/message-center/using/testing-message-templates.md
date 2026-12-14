@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Testare modelli di messaggi transazionali
+title: Modelli di messaggi
 description: Scopri come gestire gli indirizzi di seed nei messaggi transazionali per visualizzarli in anteprima e testarli in Adobe Campaign Classic
 feature: Transactional Messaging, Message Center, Templates
 audience: message-center
@@ -26,12 +26,12 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '298'
-ht-degree: 1%
+source-wordcount: '294'
+ht-degree: 2%
 ---
-# Testare modelli di messaggi transazionali {#testing-message-templates}
+# Modelli di messaggi{#testing-message-templates}
 
 Una volta che il [modello di messaggio](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/real-time/transactional-template){target="_blank"} (documentazione di Campaign v8) è pronto, segui i passaggi seguenti per visualizzarlo in anteprima e testarlo.
 
@@ -51,7 +51,7 @@ Lo scopo di questi dati è quello di testare i messaggi prima della loro consegn
 
 Queste informazioni ti consentono di personalizzare il contenuto dei messaggi utilizzando tag di personalizzazione (per ulteriori informazioni, consulta [Creare il contenuto del messaggio](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/real-time/transactional-template#create-message-content){target="_blank"} (documentazione di Campaign v8).
 
-1. Seleziona il modello di messaggio transazionale.
+1. Select il modello di messaggio transazionale.
 
 1. Nel modello, fare clic sulla scheda **[!UICONTROL Seed addresses]**.
 

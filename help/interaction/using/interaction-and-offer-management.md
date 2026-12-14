@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Gestione dell’interazione e delle offerte
+title: Introduzione all’interazione
 description: Scopri come inviare le offerte migliori ai tuoi contatti in base alle regole di idoneità
 feature: Interaction, Offers
 exl-id: 62b8fdcd-8423-496c-8407-ab89a3a70721
@@ -22,14 +22,12 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77efa1dcdb82a478e93565e84099d568f6a5f5fe
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '545'
 ht-degree: 2%
 ---
-# Gestione dell’interazione e delle offerte{#interaction-and-offer-management}
-
-
+# Introduzione all’interazione{#interaction-and-offer-management}
 
 L’interazione ti consente di rispondere in tempo reale durante un’interazione con un determinato contatto (un cliente o un target) rendendolo una o più offerte adattate. Ad esempio, possono essere semplici messaggi di comunicazione, offerte speciali su uno o più prodotti o un servizio.
 

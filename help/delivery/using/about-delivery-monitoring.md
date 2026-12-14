@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
 source-wordcount: '1002'
 ht-degree: 3%
@@ -111,8 +111,8 @@ In Adobe Campaign Classic, **Monitoraggio del recapito messaggi** è gestito dal
 **Per le installazioni on-premise**, ecco alcune linee guida aggiuntive sul monitoraggio del recapito messaggi:
 
 * Controlla regolarmente la [velocità effettiva di consegna](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#delivery-throughput){target="_blank"} (documentazione di Campaign v8) per l&#39;intera piattaforma per verificare se è coerente con la configurazione originale.
-* Verifica che [nuovi tentativi](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure) siano configurati correttamente (30 minuti per il periodo di esecuzione dei nuovi tentativi e più di 20 tentativi) nei modelli di consegna.
-* Verificare regolarmente che la cassetta postale [bounce](delivery-failures-quarantine.md#bounce-mail-management) sia accessibile e che l&#39;account non stia per scadere.
+* Verifica che [nuovi tentativi](communication-channels.md) siano configurati correttamente (30 minuti per il periodo di esecuzione dei nuovi tentativi e più di 20 tentativi) nei modelli di consegna.
+* Verificare regolarmente che la cassetta postale [bounce](delivery-failures-quarantine.md#bounce-mail-config) sia accessibile e che l&#39;account non stia per scadere.
 * Controlla ogni velocità effettiva di consegna, accessibile dal [dashboard di consegna](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}, per assicurarti che sia coerente con la validità del contenuto della consegna (ad esempio, le &quot;vendite flash&quot; devono essere consegnate in minuti, non in giorni).
 * Quando utilizzate le onde, verificate che ogni onda abbia tempo sufficiente per terminare prima che venga attivata quella successiva.
 * Verifica che il numero di errori e le nuove [quarantene](delivery-failures-quarantine.md) siano coerenti con le altre consegne.
@@ -122,7 +122,7 @@ In Adobe Campaign Classic, **Monitoraggio del recapito messaggi** è gestito dal
 
 È possibile eseguire azioni specifiche quando si verificano problemi con le consegne in **distribuzioni ibride/on-premise**:
 
-* [Problemi di recapito messaggi](../../production/using/performance-and-throughput-issues.md#deliverability_issues)
+* [Problemi di recapito messaggi](../../production/using/performance-and-throughput-issues.md#deliverability-issues)
 * [Problemi relativi alla visualizzazione delle immagini](../../production/using/image-display-issues.md)
 * [Problemi di prestazioni della consegna](delivery-performance-troubleshooting.md)
 * [Problemi relativi ai file temporanei](../../production/using/temporary-files.md) - *solo clienti on-premise*
