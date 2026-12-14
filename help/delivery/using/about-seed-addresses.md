@@ -39,10 +39,10 @@ Gli indirizzi seed ti consentono di ricevere una copia di una consegna, di contr
 
 >[!TAB Documentazione indirizzi seed]
 
-Per ulteriori informazioni sugli indirizzi di seed, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target=_blank}.
+Per ulteriori informazioni sugli indirizzi di seed, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target=_blank}.
 
 
-[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"}
+[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"}
 
 
 >[!TAB Usa indirizzi seed]

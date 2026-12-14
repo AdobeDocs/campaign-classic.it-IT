@@ -49,22 +49,22 @@ Per ulteriori informazioni sul canale SMS, consulta la [documentazione di Campai
 
 Scopri i passaggi chiave per creare e inviare una consegna SMS **nella documentazione di Campaign v8**:
 
-* [Creare una consegna SMS](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}: scopri come creare una consegna SMS.
-* [Definisci il contenuto](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}: scopri come definire e personalizzare il contenuto di una consegna SMS.
-* [Select il pubblico](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}: scopri come impostare il pubblico di una consegna SMS.
-* [Inviare bozze SMS](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}: scopri come inviare bozze di una consegna SMS.
-* [Invia al pubblico](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}: scopri come inviare una consegna SMS a un pubblico.
+* [Creare una consegna SMS](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"}: scopri come creare una consegna SMS.
+* [Definisci il contenuto](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"}: scopri come definire e personalizzare il contenuto di una consegna SMS.
+* [Select il pubblico](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"}: scopri come impostare il pubblico di una consegna SMS.
+* [Inviare bozze SMS](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"}: scopri come inviare bozze di una consegna SMS.
+* [Invia al pubblico](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"}: scopri come inviare una consegna SMS a un pubblico.
 
 
 >[!TAB Configurazione del canale SMS]
 
 Consulta queste pagine per scoprire come configurare il canale SMS **nella documentazione di Campaign v8**:
 
-* [Impostazioni di consegna SMS](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/sms-delivery-settings){target="_blank"}: scopri come impostare una consegna SMS.
-* [Impostazioni account esterno SMPP](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-external-account){target="_blank"}: scopri come configurare l’account esterno SMPP.
-* [Convalida di una connessione SMPP](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}: scopri come convalidare una connessione SMPP.
-* [Infrastruttura mid-sourcing](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}: scopri come configurare una consegna SMS in un&#39;infrastruttura mid-sourcing.
-* [Descrizione del connettore SMPP](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}: scopri le impostazioni del connettore SMPP nelle consegne.
+* [Impostazioni di consegna SMS](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/sms/config-sms/sms-delivery-settings){target="_blank"}: scopri come impostare una consegna SMS.
+* [Impostazioni account esterno SMPP](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/sms/config-sms/smpp-external-account){target="_blank"}: scopri come configurare l’account esterno SMPP.
+* [Convalida di una connessione SMPP](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"}: scopri come convalidare una connessione SMPP.
+* [Infrastruttura mid-sourcing](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"}: scopri come configurare una consegna SMS in un&#39;infrastruttura mid-sourcing.
+* [Descrizione del connettore SMPP](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"}: scopri le impostazioni del connettore SMPP nelle consegne.
 
 
 >[!ENDTABS]
