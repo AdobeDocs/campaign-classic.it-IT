@@ -127,13 +127,13 @@ Il contenuto incluso nella documentazione di Campaign v8 è stato rimosso dalla 
 | Creazione e invio di consegne | [Creare un messaggio](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
 | Rapporti, analisi descrittiva e cubi | [Introduzione al reporting](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
 | Test A/B | [Introduzione ai test A/B](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"} |
-| Indirizzi di seed | [Indirizzi di seed](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
+| Indirizzi di seed | [Indirizzi di seed](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
 | Servizi e abbonamenti | [Gestione sottoscrizioni](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} |
 | Modulo di gestione dei contenuti | [Informazioni sulla gestione dei contenuti](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"} |
 | Autorizzazioni | [Introduzione alle autorizzazioni](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
 | Moduli di input | [Introduzione ai moduli di input](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} |
-| Schemi e modello dati | [Utilizzare gli schemi](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} |
-| Privacy e consenso | [Gestione della privacy](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security){target="_blank"} |
+| Schemi e modello dati | [Utilizzare gli schemi](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/schemas){target="_blank"} |
+| Privacy e consenso | [Gestione della privacy](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/privacy/security){target="_blank"} |
 
 ## Risorse aggiuntive
 
