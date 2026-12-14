@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Informazioni sulla tabella dei destinatari personalizzata
+title: Utilizzare una tabella dei destinatari personalizzata
 description: Informazioni sulla tabella dei destinatari personalizzata
 feature: Configuration, Custom Resources
 role: User, Developer
@@ -33,10 +33,10 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '374'
-ht-degree: 3%
+source-wordcount: '375'
+ht-degree: 4%
 ---
 
 # Utilizzare una tabella dei destinatari personalizzata{#about-custom-recipient-table}
@@ -47,16 +47,16 @@ Adobe Campaign offre una tabella dei destinatari incorporata alla quale sono col
 >
 >Nell’ambito della transizione da Campaign v7 a v8, il set di documentazione di Campaign Classic è stato razionalizzato e riorganizzato. Le funzioni comuni sono ora disponibili esclusivamente nel set di documentazione di Campaign v8. In questa pagina sono elencate le pagine che descrivono come utilizzare una tabella dei destinatari personalizzata.
 >
->[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
+>[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
 ## Utilizzare una tabella dei destinatari personalizzata nella documentazione di Campaign v8 {#v8-documentation}
 
-* [Utilizza una tabella dei destinatari personalizzata](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (documentazione di Campaign v8): principi, vantaggi, raccomandazioni e limitazioni.
-* [Caratteristiche dello schema](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} (documentazione di Campaign v8): schemi necessari per una tabella dei destinatari personalizzata.
-* [Mappatura target](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentazione di Campaign v8): crea gli schemi collegati alla tabella personalizzata e alla mappatura target.
-* [Configurazione dell&#39;interfaccia](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} (documentazione di Campaign v8): configura la console in modo che funzioni con la tabella personalizzata.
-* [Indirizzi seed](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} (documentazione di Campaign v8): utilizza gli indirizzi seed con una tabella personalizzata.
-* [Creare filtri](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"} (documentazione di Campaign v8): creare filtri predefiniti per la tabella personalizzata.
-* [Creare un elenco di profili con un flusso di lavoro](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"} (documentazione di Campaign v8): creare elenchi con un flusso di lavoro di targeting.
-* [Gestione dei flussi di lavoro](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"} (documentazione di Campaign v8): basa i tuoi flussi di lavoro sulla tabella personalizzata.
-* [Gestione dei rapporti](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"} (documentazione di Campaign v8): adatta i rapporti che si basano sulla tabella dei destinatari predefinita.
+* [Utilizza una tabella dei destinatari personalizzata](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (documentazione di Campaign v8): principi, vantaggi, raccomandazioni e limitazioni.
+* [Caratteristiche dello schema](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} (documentazione di Campaign v8): schemi necessari per una tabella dei destinatari personalizzata.
+* [Mappatura target](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentazione di Campaign v8): crea gli schemi collegati alla tabella personalizzata e alla mappatura target.
+* [Configurazione dell&#39;interfaccia](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} (documentazione di Campaign v8): configura la console in modo che funzioni con la tabella personalizzata.
+* [Indirizzi seed](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} (documentazione di Campaign v8): utilizza gli indirizzi seed con una tabella personalizzata.
+* [Creare filtri](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"} (documentazione di Campaign v8): creare filtri predefiniti per la tabella personalizzata.
+* [Creare un elenco di profili con un flusso di lavoro](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"} (documentazione di Campaign v8): creare elenchi con un flusso di lavoro di targeting.
+* [Gestione dei flussi di lavoro](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"} (documentazione di Campaign v8): basa i tuoi flussi di lavoro sulla tabella personalizzata.
+* [Gestione dei rapporti](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"} (documentazione di Campaign v8): adatta i rapporti che si basano sulla tabella dei destinatari predefinita.

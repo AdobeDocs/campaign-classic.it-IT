@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Modificare i moduli
+title: Moduli di input
 description: Modificare i moduli
 feature: Configuration
 role: Developer
@@ -29,13 +29,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '150'
-ht-degree: 4%
+ht-degree: 12%
 ---
 
-# Modificare i moduli{#editing-forms}
+# Moduli di input{#editing-forms}
 
 Gli addetti al marketing e gli operatori utilizzano i moduli di input per creare, modificare e visualizzare in anteprima i record. Forms mostra una rappresentazione visiva delle informazioni.
 
@@ -43,9 +43,9 @@ Gli addetti al marketing e gli operatori utilizzano i moduli di input per creare
 >
 >Nell’ambito della transizione da Campaign v7 a v8, il set di documentazione di Campaign Classic è stato razionalizzato e riorganizzato. Le funzioni comuni sono ora disponibili esclusivamente nel set di documentazione di Campaign v8. Per informazioni su come creare, modificare e convalidare i moduli di input, consulta la documentazione di Campaign v8.
 >
->[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
+>[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
 
 ## Moduli di input nella documentazione di Campaign v8 {#v8-documentation}
 
-* [Modifica moduli](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (documentazione di Campaign v8): tipi di moduli, immagini, crea un modulo semplice o multipagina, modifica un modulo standard e convalida i moduli.
+* [Modifica moduli](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (documentazione di Campaign v8): tipi di moduli, immagini, crea un modulo semplice o multipagina, modifica un modulo standard e convalida i moduli.
 * [Moduli di input](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} (documentazione di Campaign v8): struttura, formattazione, contenitori e controlli dei moduli di input.

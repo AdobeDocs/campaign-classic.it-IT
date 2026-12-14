@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Gestione dell’interazione e delle offerte
+title: Introduzione all’interazione
 description: Scopri come inviare le offerte migliori ai tuoi contatti in base alle regole di idoneità
 feature: Interaction, Offers
 exl-id: 62b8fdcd-8423-496c-8407-ab89a3a70721
@@ -22,14 +22,12 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77efa1dcdb82a478e93565e84099d568f6a5f5fe
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '545'
 ht-degree: 2%
 ---
-# Gestione dell’interazione e delle offerte{#interaction-and-offer-management}
-
-
+# Introduzione all’interazione{#interaction-and-offer-management}
 
 L’interazione ti consente di rispondere in tempo reale durante un’interazione con un determinato contatto (un cliente o un target) rendendolo una o più offerte adattate. Ad esempio, possono essere semplici messaggi di comunicazione, offerte speciali su uno o più prodotti o un servizio.
 
@@ -41,11 +39,11 @@ L’interazione consente di creare e gestire un catalogo di offerte e configurar
 
 >[!NOTE]
 >
->Nell’ambito della transizione da Campaign v7 a v8, il set di documentazione di Campaign Classic è stato razionalizzato e riorganizzato. Le funzioni comuni sono ora disponibili esclusivamente nel set di documentazione di Campaign v8. Per ulteriori informazioni sull&#39;interazione, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/interaction){target=_blank}.
+>Nell’ambito della transizione da Campaign v7 a v8, il set di documentazione di Campaign Classic è stato razionalizzato e riorganizzato. Le funzioni comuni sono ora disponibili esclusivamente nel set di documentazione di Campaign v8. Per ulteriori informazioni sull&#39;interazione, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction){target=_blank}.
 >
->[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/interaction){target="_blank"}
+>[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction){target="_blank"}
 
-Questa sezione descrive solo le funzionalità di interazione non descritte nella documentazione di Campaign v8: [simulazione offerta](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/simulating-offers/about-offers-simulation){target="_blank"} (documentazione di Campaign v8), [presentazione offerta](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/managing-an-offer-catalog/managing-offer-presentation){target="_blank"} (documentazione di Campaign v8), [approvazione offerta](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/managing-an-offer-catalog/approving-and-activating-an-offer){target="_blank"} (documentazione di Campaign v8), [modelli offerta](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/managing-an-offer-catalog/managing-offer-templates){target="_blank"} (documentazione di Campaign v8) e [impostazioni avanzate](using-advanced-parameters.md).
+Questa sezione descrive solo le funzionalità di interazione non descritte nella documentazione di Campaign v8: [simulazione offerta](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/simulating-offers/about-offers-simulation){target="_blank"} (documentazione di Campaign v8), [presentazione offerta](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/managing-an-offer-catalog/managing-offer-presentation){target="_blank"} (documentazione di Campaign v8), [approvazione offerta](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/managing-an-offer-catalog/approving-and-activating-an-offer){target="_blank"} (documentazione di Campaign v8), [modelli offerta](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/managing-an-offer-catalog/managing-offer-templates){target="_blank"} (documentazione di Campaign v8) e [impostazioni avanzate](using-advanced-parameters.md).
 
 ![](assets/Offermgt2.png)
 
@@ -55,6 +53,6 @@ Questa sezione descrive solo le funzionalità di interazione non descritte nella
 
 | Pagine utili | Risorse aggiuntive |
 |---|---|
-| [Passaggi per l&#39;implementazione dell&#39;interazione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/interaction){target="_blank"} (documentazione di Campaign v8) | [Verifica della distribuzione delle offerte](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/simulating-offers/about-offers-simulation){target="_blank"} (documentazione di Campaign v8) |
-| [Ambienti di progettazione/in tempo reale](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env){target="_blank"} (documentazione di Campaign v8) | [Aggiunta di un&#39;offerta tramite e-mail](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/interaction-send-offers){target="_blank"} (documentazione di Campaign v8) |
-| [Creazione di spazi dell&#39;offerta](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/interaction-settings/interaction-offer-spaces){target="_blank"} (documentazione di Campaign v8) | [Caso d&#39;uso: aggiungere un&#39;offerta in un sito Web](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/offers/case-study/offers-on-an-inbound-channel){target="_blank"} (documentazione di Campaign v8) |
+| [Passaggi per l&#39;implementazione dell&#39;interazione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction){target="_blank"} (documentazione di Campaign v8) | [Verifica della distribuzione delle offerte](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/simulating-offers/about-offers-simulation){target="_blank"} (documentazione di Campaign v8) |
+| [Ambienti di progettazione/in tempo reale](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-settings/interaction-env){target="_blank"} (documentazione di Campaign v8) | [Aggiunta di un&#39;offerta tramite e-mail](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-send-offers){target="_blank"} (documentazione di Campaign v8) |
+| [Creazione di spazi dell&#39;offerta](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/interaction-settings/interaction-offer-spaces){target="_blank"} (documentazione di Campaign v8) | [Caso d&#39;uso: aggiungere un&#39;offerta in un sito Web](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/offers/case-study/offers-on-an-inbound-channel){target="_blank"} (documentazione di Campaign v8) |
