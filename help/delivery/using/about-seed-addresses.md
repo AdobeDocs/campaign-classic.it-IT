@@ -49,8 +49,8 @@ Per ulteriori informazioni sugli indirizzi di seed, consulta la [documentazione 
 
 Scopri come utilizzare gli indirizzi di seed **nella documentazione di Campaign v8**:
 
-* [Caso d&#39;uso: selezionare gli indirizzi seed in base ai criteri](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}: scegliere gli indirizzi seed in base a criteri di selezione specifici.
-* [Caso d&#39;uso: configurare la sostituzione del campo](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}: compilare i campi vuoti degli indirizzi seed con i valori dell&#39;elenco dei destinatari.
+* [Caso d&#39;uso: selezionare gli indirizzi seed in base ai criteri](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}: scegliere gli indirizzi seed in base a criteri di selezione specifici.
+* [Caso d&#39;uso: configurare la sostituzione del campo](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}: compilare i campi vuoti degli indirizzi seed con i valori dell&#39;elenco dei destinatari.
 
 
 >[!ENDTABS]

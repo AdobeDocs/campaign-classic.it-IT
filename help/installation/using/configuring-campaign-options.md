@@ -318,11 +318,11 @@ Il nodo **[!UICONTROL Administration / Platform / Options]** consente di configu
  <tbody> 
   <tr> 
    <td> <span class="uicontrol">NcmRessourcesDir</span> <br /> </td> 
-   <td> Posizione delle risorse da pubblicare nella console client di Adobe Campaign. Vedi <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">questa sezione</a>.<br /> </td> 
+   <td> Posizione delle risorse da pubblicare nella console client di Adobe Campaign. Vedi <a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">questa sezione</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmRessourcesDirPreview</span> <br /> </td> 
-   <td> Posizione delle risorse da visualizzare in anteprima nella console client di Adobe Campaign. Vedi <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">questa sezione</a>.<br /> </td> 
+   <td> Posizione delle risorse da visualizzare in anteprima nella console client di Adobe Campaign. Vedi <a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">questa sezione</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_DefaultIgnoredImage</span> <br /> </td> 
@@ -342,7 +342,7 @@ Il nodo **[!UICONTROL Administration / Platform / Options]** consente di configu
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmPublishingDir</span> <br /> </td> 
-   <td> Cartella principale per le pubblicazioni.<br /> Per ulteriori informazioni sulla generazione di contenuti HTML e Text, consulta <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">questa sezione</a>.<br /> </td> 
+   <td> Cartella principale per le pubblicazioni.<br /> Per ulteriori informazioni sulla generazione di contenuti HTML e Text, consulta <a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">questa sezione</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkImageUrl</span> <br /> </td> 

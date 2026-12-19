@@ -158,7 +158,7 @@ Nella tabella seguente sono elencati tutti i pacchetti incorporati di Campaign.
   </tr> 
   <tr> 
    <td> Gestione contenuti<br /> </td> 
-   <td> Crea newsletter o siti Web ricorrenti, quindi convalida e pubblica i messaggi. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">Ulteriori informazioni</a> <br /> </td> 
+   <td> Crea newsletter o siti Web ricorrenti, quindi convalida e pubblica i messaggi. <a href="https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">Ulteriori informazioni</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 

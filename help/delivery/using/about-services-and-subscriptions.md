@@ -51,18 +51,18 @@ Adobe Campaign consente di creare e amministrare servizi di informazioni quali n
 
 >[!TAB Documentazione su servizi e sottoscrizioni]
 
-Per ulteriori informazioni su servizi e abbonamenti, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
+Per ulteriori informazioni su servizi e abbonamenti, consulta la [documentazione di Campaign v8](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
 
 
-[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+[![immagine](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
 
 
 >[!TAB Abbonamenti e condivisione]
 
 Scopri come gestire servizi, abbonamenti e la condivisione delle consegne **nella documentazione di Campaign v8**:
 
-* [Gestione abbonamenti](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: crea e amministra servizi di informazioni e gestisci gli abbonamenti.
-* [Marketing virale e social marketing](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: consenti ai destinatari di condividere le consegne con la propria rete e di tenere traccia della condivisione.
+* [Gestione abbonamenti](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: crea e amministra servizi di informazioni e gestisci gli abbonamenti.
+* [Marketing virale e social marketing](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: consenti ai destinatari di condividere le consegne con la propria rete e di tenere traccia della condivisione.
 
 
 >[!ENDTABS]
