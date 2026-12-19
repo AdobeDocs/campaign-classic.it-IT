@@ -122,7 +122,7 @@ Controllare le colonne **[!UICONTROL Result]** di entrambe le sezioni della fine
 
 ## Abbonati a un servizio {#subscribing-to-a-service}
 
-Nella maggior parte dei casi, i destinatari si abbonano a una newsletter tramite una pagina di destinazione dedicata, come spiegato in [questa sezione](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}. Tuttavia, i profili dei destinatari filtrati possono essere abbonati a un servizio (newsletter o servizio virale) manualmente. Per eseguire questa operazione:
+Nella maggior parte dei casi, i destinatari si abbonano a una newsletter tramite una pagina di destinazione dedicata, come spiegato in [questa sezione](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}. Tuttavia, i profili dei destinatari filtrati possono essere abbonati a un servizio (newsletter o servizio virale) manualmente. Per eseguire questa operazione:
 
 1. Seleziona i destinatari da abbonare e fai clic con il pulsante destro del mouse.
 1. Seleziona **[!UICONTROL Actions > Subscribe selection to a service]**.
@@ -152,4 +152,4 @@ Per verificare il processo, passare alla scheda **[!UICONTROL Subscriptions]** d
 
 >[!NOTE]
 >
->Per ulteriori informazioni sulla creazione e la configurazione di Information Services, consulta [questa pagina](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.
+>Per ulteriori informazioni sulla creazione e la configurazione di Information Services, consulta [questa pagina](https://experienceleague.adobe.com/it/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.
